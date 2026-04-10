@@ -88,7 +88,7 @@ Contains 2 surgical templates (Orthopedics & General Surgery) with 4 clauses eac
 - CSS media queries for print-friendly document
 - Includes timestamp and surgical procedure details
 
-### 5. **Accessibility Features**
+### 5. **Accessibility Features*
 - Large touch-friendly buttons (30px minimum height) for elderly tablet users
 - High contrast design (WCAG AAA compliant)
 - "Read Aloud" button with Web Speech API
